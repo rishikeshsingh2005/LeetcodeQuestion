@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/0066-plus-one/) | Easy |
 | [0136-single-number](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/0136-single-number/) | Easy |
 | [0561-array-partition](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/0561-array-partition/) | Easy |
+| [0643-maximum-average-subarray-i](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -134,5 +135,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/rishikeshsingh2005/LeetcodeQuestion/tree/main/2090-k-radius-subarray-averages/) | Medium |
 <!---LeetCode Topics End-->
